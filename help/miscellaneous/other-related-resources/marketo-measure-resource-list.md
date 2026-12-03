@@ -53,46 +53,4 @@ Here are various links to pertinent articles/videos to help you get up and runni
 
 ## Videos {#videos}
 
-Here are a couple of videos    help you get up to speed:
-
-* [[!DNL Marketo Measure] Intro Training](https://share.vidyard.com/watch/Pb4DuWJwtFgw3jUBDGneb4?) (22 mins)
-* [[!DNL Marketo Measure] Reporting in SFDC](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html) (30-45mins)
-
-**[[!DNL Marketo Measure] 101](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html) (~30 minutes)**
-
-This course series is designed as a general introduction to the basic concepts that you need to know to master [!DNL Marketo Measure]. It provides an introduction to the concept of attribution, what [!DNL Marketo Measure] does as a tool, and the general framework on which [!DNL Marketo Measure] operates.
-
-Topics covered:
-
-* What is Attribution
-* What is [!DNL Marketo Measure]
-* [!DNL Marketo Measure] Data
-* Touchpoints
-* Attribution Models
-
-**[[!DNL Marketo Measure] Reporting in SFDC](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html) (30-45 minutes)**
-
-This course series is designed as an introduction to the [!DNL Marketo Measure] stock reports that have been installed into Salesforce. These reports act as the foundation for most reporting you do with [!DNL Marketo Measure] data.
-
-Topics covered:
-
-* Leads by ID Report
-* Leads by Channel Report
-* Leads/Contacts ([!DNL Marketo Measure] Persons) by ID Report
-* Leads/Contacts ([!DNL Marketo Measure] Persons) by Channel Report
-* Opportunities by ID Report
-* Opportunities by Channel Report
-
-**[Channel Management](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html)**
-
-This course covers various ways that you can customize [!DNL Marketo Measure], in terms of online and offline tracking. This course is more advanced, and may not be relevant to all users.
-
-Topics covered:
-
-* Online Channel Setup
-* Creating and Editing Online Channel Rules
-* Mapping [!DNL Salesforce] Campaigns to Channels
-* Campaign and Campaign Member Fields
-* Offline Channel Management
-
-Here are all [beginner E-Learning videos](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html).
+Visit the [Tutorials site](https://experienceleague.adobe.com/en/docs/marketo-measure-learn/tutorials/overview){target="_blank"} to peruse a variety of video topics and learn how to get the most out of Adobe Marketo Measure.
